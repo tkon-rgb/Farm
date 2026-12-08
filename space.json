@@ -1,8 +1,0 @@
-{
-  "runtime": "typescript",
-  "platformVersion": 31,
-  "entry": "client/dist/index.html",
-  "name": "はむにぎり工房",
-  "slug": "hamunigirigong-fang",
-  "managedCronJobs": []
-}
