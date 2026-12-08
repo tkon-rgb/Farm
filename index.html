@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f5f0e4"><meta name="description" content="海辺でのんびり真珠を育てる、あたたかな箱庭養殖ゲーム"><title>うみの真珠養殖場</title><link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar"><div class="brand"><span class="brand-icon">✿</span><div><b>うみの真珠養殖場</b><small>UMI NO SHINJU FARM</small></div></div><div class="wallet"><span>🪙</span><b id="coins">1,280</b><span class="coin-label">こばん</span></div><button class="round-button" id="sound" aria-label="音の切り替え">♫</button></header>
+  <main>
+    <section class="hero"><div class="greeting"><button class="date-pill" id="timeSpeed" aria-label="時間の進み方を変更"><span class="sun-dot"></span><span id="season">初夏 · 3日目</span><span class="divider">|</span><span id="clock">08:24</span><span class="speed-mark">×1</span></button><h1>おはよう、<em>しおかぜ</em>の<br>気持ちいい朝だよ。</h1><p>今日も貝たちが、海の中でゆらゆら。</p></div><div class="weather"><span id="weatherIcon">☀️</span><b id="weatherName">うすぐもり</b><small id="water">水質  とても良好</small></div></section>
+    <section class="scene" aria-label="真珠養殖場の海辺"><div class="sky"><span class="cloud cloud-a">☁</span><span class="cloud cloud-b">☁</span><span class="bird">⌁</span><span class="sun">☀</span></div><div class="island"><span class="hut">🏡</span><span class="palm">🌴</span><span class="flower">🌼</span></div><div class="sea"><div class="sea-glow"></div><div class="rope rope-1"></div><div class="rope rope-2"></div><div class="buoy buoy-a">◉</div><div class="buoy buoy-b">◉</div><div class="buoy buoy-c">◉</div><div class="buoy buoy-d">◉</div><div class="buoy buoy-e">◉</div><div class="buoy buoy-f">◉</div><div class="wave wave-a">〰</div><div class="wave wave-b">〰</div><div class="float-fish">🐟</div><div class="dock">▰▰▰▰▰</div></div><div class="scene-caption"><span>📍 あさなぎ湾</span><span>潮の流れ　穏やか</span></div><button class="scene-action" id="inspectFarm">養殖場をみる <span>↗</span></button></section>
+    <section class="alert-card" id="alertCard"><div class="alert-icon" id="alertIcon">🌱</div><div class="alert-copy"><b id="alertTitle">今日の養殖メモ</b><span id="alertText">海水は澄んでいて、貝たちは元気です。</span></div><button id="alertAction">見にいく <span>›</span></button></section>
+    <section class="section-heading"><div><span class="eyebrow">YOUR LITTLE FARM</span><h2>養殖のようす</h2></div><button class="text-button" data-tab="farm">すべて見る <span>›</span></button></section>
+    <section class="beds" id="beds"></section>
+    <section class="quick-stats"><div><span>🐚</span><div><b id="shellCount">12</b><small>育てている貝</small></div></div><div><span>✨</span><div><b id="pearlCount">3</b><small>真珠のコレクション</small></div></div><div><span>💧</span><div><b>96<span class="unit">%</span></b><small>海水のきれいさ</small></div></div></section>
+    <section class="section-heading collection-heading"><div><span class="eyebrow">YOUR TREASURES</span><h2>真珠のコレクション</h2></div><button class="text-button" data-tab="collection">図鑑をひらく <span>›</span></button></section><section class="pearls" id="pearls"></section>
+    <section class="market-card"><div class="market-art">🧺<span>✦</span></div><div><span class="eyebrow">TODAY'S MARKET</span><h3>浜の朝市</h3><p>真珠を出品して、養殖場を大きくしよう。</p></div><button id="marketButton">のぞいてみる <span>›</span></button></section>
+  </main>
+  <nav class="bottom-nav" aria-label="メインメニュー"><button class="nav-item active" data-tab="home"><span>⌂</span><small>ホーム</small></button><button class="nav-item" data-tab="farm"><span>◉</span><small>養殖場</small></button><button class="nav-item" data-tab="collection"><span>✧</span><small>真珠図鑑</small></button><button class="nav-item" data-tab="market"><span>♧</span><small>浜の朝市</small></button></nav>
+</div>
+<dialog id="modal"><div class="modal-head"><span class="eyebrow" id="modalEyebrow">AT THE FARM</span><button id="closeModal" aria-label="閉じる">×</button></div><div id="modalBody"></div></dialog>
+<div class="toast" id="toast"></div><script type="module" src="./game.js"></script>
+</body></html>
